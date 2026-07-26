@@ -1,0 +1,56 @@
+.services-section {
+  padding: 80px;
+  text-align: center;
+  background: white;
+}
+
+.services-section h2 {
+  font-size: 40px;
+  color: #222;
+}
+
+.services-section p {
+  color: #666;
+  margin: 10px 0 50px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.service-card {
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+  transition: .3s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+.service-icon {
+  font-size: 50px;
+  color: #ff7a00;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  margin-bottom: 20px;
+}
+
+.service-card button {
+  background: #0f4c81;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.service-card button:hover {
+  background: #08345b;
+}
